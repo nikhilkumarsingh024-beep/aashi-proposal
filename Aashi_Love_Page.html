@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>For Aashi ❤️</title>
+<style>
+body{
+font-family: Arial, sans-serif;
+background: linear-gradient(135deg,#ff9ecf,#ffd6e8);
+display:flex;justify-content:center;align-items:center;
+height:100vh;margin:0;text-align:center;
+}
+.card{
+background:white;padding:30px;border-radius:20px;
+max-width:420px;box-shadow:0 4px 20px rgba(0,0,0,.15);
+}
+button{
+padding:12px 20px;margin:10px;border:none;
+border-radius:10px;font-size:16px;cursor:pointer;
+}
+.yes{background:#ff4d88;color:white;}
+.no{background:#ddd;}
+#msg{margin-top:20px;font-size:20px;font-weight:bold;color:#e6005c;}
+</style>
+</head>
+<body>
+<div class="card">
+<h1>💖 Dear Aashi 💖</h1>
+<p>
+Jab bhi tumhara naam dekhta hoon, chehre par smile aa jaati hai. 😊<br><br>
+Aashi ❣️😘🧿♾️<br>
+Kya tum meri special friend banogi?
+</p>
+<button class="yes" onclick="answerYes()">Yes ❤️</button>
+<button class="no" onclick="moveBtn(this)">No 🙈</button>
+<div id="msg"></div>
+</div>
+
+<script>
+function answerYes(){
+document.getElementById('msg').innerHTML='Yay! ❤️ Tumne mera din bana diya!';
+}
+function moveBtn(btn){
+btn.style.position='absolute';
+btn.style.left=Math.random()*80+'vw';
+btn.style.top=Math.random()*80+'vh';
+}
+</script>
+</body>
+</html>
